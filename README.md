@@ -1,1 +1,3 @@
-# PD_MDS_CLIPS_expert_system
+This project implements the 2015 Movement Disorder Society (MDS) clinical diagnostic criteria for Parkinson’s disease in a CLIPS-based expert system. It uses staged, deductive reasoning to evaluate parkinsonism, absolute exclusions, supportive criteria, and red flags, then reports a diagnostic classification and its contributing evidence. Selected inputs accept NA, with targeted handling of unassessed information. Ten synthetic patient cases produced the expected classifications.
+
+The project contains two files: `rules.clp` contains the knowledge base and interactive assessment; `test_pd_system.py` runs the ten synthetic cases using Python and clipspy.
